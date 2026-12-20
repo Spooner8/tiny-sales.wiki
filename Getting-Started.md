@@ -37,3 +37,9 @@ Under **Einstellungen → System** you can choose the colour and a light or dark
 ## Where is my data?
 
 By default in `%APPDATA%\ch.swen-loeffler.tinysales\` on the computer. You can choose another place (for example a NAS) under **Einstellungen → Daten**. Make regular backups, see [Data, backup and updates](Data-Backup-Updates).
+
+## Help in the app
+
+Press **F1** or choose **Mehr → Hilfe** to open this help inside the app. It opens at the section for the screen you are on, for example the payment section while paying. The pages are read from this wiki each time, so they are always up to date; without an internet connection the last page read is shown. The app shows the German pages.
+
+![The help in the app, opened while paying](images/help.png)

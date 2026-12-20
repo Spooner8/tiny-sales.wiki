@@ -37,3 +37,9 @@ Unter **Einstellungen → System** wählen Sie die Farbe und ein helles oder dun
 ## Wo liegen meine Daten?
 
 Standardmässig in `%APPDATA%\ch.swen-loeffler.tinysales\` auf dem Computer. Unter **Einstellungen → Daten** können Sie einen anderen Ort wählen, zum Beispiel ein NAS. Machen Sie regelmässig ein Backup, siehe [Daten, Backup und Updates](Data-Backup-Updates-DE).
+
+## Hilfe in der App
+
+Mit **F1** oder **Mehr → Hilfe** öffnen Sie diese Hilfe direkt in der App. Sie öffnet an der Stelle, die zum aktuellen Bildschirm passt, zum Beispiel beim Bezahlen den Abschnitt «Bezahlen». Die Seiten werden jedes Mal aus diesem Wiki gelesen und sind deshalb immer aktuell; ohne Internet erscheint die zuletzt gelesene Fassung.
+
+![Die Hilfe in der App, geöffnet beim Bezahlen](images/help.png)
